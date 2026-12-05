@@ -5,7 +5,7 @@ description: "Privacy Policy for Lesson Llama."
 
 # Privacy Policy
 
-_Last updated 24 September 2026_
+_Last updated 5 December 2026_
 
 ## In short
 
@@ -65,7 +65,16 @@ To send you service messages about your account or subscription. Legal basis: pe
 
 Connecting Google Classroom is optional. Nothing in the product requires it, and everything else works without it.
 
-If you connect it, we read the list of courses you teach so that you can set up your classes without retyping them. We request only read access.
+If you connect it, we ask Google for two permissions:
+
+- to read the list of courses you teach, so that you can set up your classes without retyping them;
+- to create and update class materials in those courses, so that you can post a lesson to a class.
+
+We post only when you choose to post a particular lesson to a particular class. Nothing is posted automatically, and nothing is posted when you save. A post contains the lesson text and the links you chose to include, written for students. Your private notes, assessment notes, differentiation notes and reflections are never included.
+
+So that posting the same lesson again updates the existing post instead of creating a duplicate, we keep a record of which lesson went to which class, along with Classroom's identifier and link for the post. The permission Google grants for each post is short-lived, and we do not store it.
+
+We do not read your students' names, class rosters, submitted work or grades, and we do not ask Google for permission to.
 
 Lesson Llama's use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements. We use Google user data only to provide and improve the features you have asked for. We do not transfer it to others except as necessary to provide those features, do not use it for advertising, and do not allow humans to read it except with your explicit permission, for security purposes, to comply with applicable law, or where the data has been aggregated and anonymised.
 
