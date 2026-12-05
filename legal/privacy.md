@@ -132,5 +132,5 @@ If you believe a child has created an account, tell us at lucy@lessonllama.app a
 
 If we change this policy in a way that materially affects you, we will tell you by email or in the app before it takes effect.
 
-Last updated: 24 September 2026.
+Last updated: 5 December 2026.
 
