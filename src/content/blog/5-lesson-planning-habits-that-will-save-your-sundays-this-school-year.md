@@ -2,11 +2,9 @@
 title: '5 Lesson Planning Habits That Will Save Your Sundays This School Year'
 description: 'Five practical lesson planning habits that help teachers reclaim their Sundays — from batching and backward planning to building a reusable lesson skeleton.'
 pubDate: 2026-08-30
-tags: ['lesson planning', 'teacher productivity', 'back to school']
+tags: ["Lesson Planning", "Teacher Wellbeing"]
+cover: '/blog-images/5-lesson-planning-habits-that-will-save-your-sundays-this-school-year.jpg'
 ---
-
-UNSPLASH QUERY: teacher planning notebook desk
-COVER: /blog-images/5-lesson-planning-habits-that-will-save-your-sundays-this-school-year.jpg
 
 It's 4:12 on a Sunday afternoon. You sat down at 10 this morning to "quickly knock out" your lesson plans, and somehow you've produced one solid day, two half-ideas, and a browser with 23 open tabs. The week ahead is still mostly a blank page, and the Sunday Scaries are creeping in right on schedule.
 
@@ -14,11 +12,11 @@ It's 4:12 on a Sunday afternoon. You sat down at 10 this morning to "quickly kno
 
 If that scene feels a little too familiar, you're not alone — and it's not a discipline problem. It's a systems problem. Most of us were never actually taught *how* to plan efficiently. We were taught how to write lesson plans for a college rubric, which is a very different thing from planning five real days for 30 real kids.
 
-The start of a new school year is the best possible moment to reset your planning routine. Here are five habits that genuinely shave hours off the process — no color-coded binder required.
+The start of a new school year is the best possible moment to reset your planning routine. Here are five habits that genuinely shave hours off the process — no colour-coded binder required.
 
 ## 1. Plan Backward From Your Big Rocks
 
-The fastest way to waste a planning session is to start with activities. You find a cute idea on Pinterest, build a day around it, and only later realize it doesn't actually move your students toward anything.
+The fastest way to waste a planning session is to start with activities. You find a cute idea on Pinterest, build a day around it, and only later realise it doesn't actually move your students toward anything.
 
 Instead, before you open a single template, ask yourself one question: **What do my students need to know or be able to do by Friday?** Write down one or two objectives — that's it. Those are your big rocks. Every activity, video, worksheet, and discussion either serves those rocks or it's decoration.
 
@@ -26,11 +24,11 @@ This also makes midweek decisions easier. When Wednesday goes sideways and you h
 
 ## 2. Batch by Subject, Not by Day
 
-Most teachers plan chronologically: all of Monday, then all of Tuesday, then all of Wednesday. It feels logical, but it forces your brain to switch contexts constantly — math brain, then reading brain, then science brain, five separate times.
+Most teachers plan chronologically: all of Monday, then all of Tuesday, then all of Wednesday. It feels logical, but it forces your brain to switch contexts constantly — maths brain, then reading brain, then science brain, five separate times.
 
 Context switching is the hidden time thief of lesson planning. Every time you jump between subjects, you lose momentum, re-find your standards, re-open your resources, and rebuild your train of thought.
 
-Try batching instead: plan the entire week's math in one focused block, then the entire week's ELA, then science. You stay in one mode, your materials stay open, and ideas from Tuesday's lesson naturally suggest improvements to Thursday's. Set a timer for each block — 30 to 45 minutes — and you'll be surprised how much you produce when you're not constantly restarting your brain.
+Try batching instead: plan the entire week's maths in one focused block, then the entire week's English, then science. You stay in one mode, your materials stay open, and ideas from Tuesday's lesson naturally suggest improvements to Thursday's. Set a timer for each block — 30 to 45 minutes — and you'll be surprised how much you produce when you're not constantly restarting your brain.
 
 ## 3. Use the Same Lesson Skeleton Every Time
 
@@ -64,12 +62,6 @@ Build a flex block into every week on purpose — one review game, one independe
 
 Under-planning slightly, deliberately, is not laziness. It's resilience.
 
-## A Little Backup Is on the Way
+## Start With One
 
-These habits work — teachers who batch, use skeletons, and plan backward consistently report cutting their planning time dramatically. But let's be honest: even a great system still takes real hours, and you're already giving this job more than enough of yours.
-
-That's exactly why we're building Lesson Llama. It's a lesson planning tool designed around how teachers actually work — helping you capture ideas in one place, build lessons from flexible structures, and get your week sketched out faster, so Sunday afternoon belongs to you again.
-
-We're not live yet. Right now, we're inviting teachers to join the waitlist at [lessonllama.app](https://lessonllama.app) — you'll be the first to know when we launch, and early members will help shape what we build. If any part of this post made you think "I wish something would just handle this for me," that's the tool we're working hard to put in your hands.
-
-In the meantime, pick just one habit from this list and try it this week. Small systems compound. Here's to shorter planning sessions — and Sundays that actually feel like the weekend.
+Pick just one habit from this list and try it this week. Small systems compound. Here's to shorter planning sessions — and Sundays that actually feel like the weekend.
