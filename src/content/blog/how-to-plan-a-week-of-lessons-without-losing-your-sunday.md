@@ -2,11 +2,9 @@
 title: 'How to Plan a Week of Lessons Without Losing Your Sunday'
 description: 'Tired of losing Sundays to lesson planning? This practical weekly routine helps teachers plan faster, batch smarter, and reclaim their weekends.'
 pubDate: 2026-09-20
-tags: ['lesson planning', 'teacher productivity', 'teacher burnout']
+tags: ["Lesson Planning", "Teacher Wellbeing"]
 cover: '/blog-images/how-to-plan-a-week-of-lessons-without-losing-your-sunday.jpg'
 ---
-
-# How to Plan a Week of Lessons Without Losing Your Sunday
 
 *Photo by [Kelly Sikkema](https://unsplash.com/@kellysikkema?utm_source=lesson_llama&utm_medium=referral) on [Unsplash](https://unsplash.com/photos/white-spiral-notebook-on-brown-wooden-table-2q_frVRXWfQ?utm_source=lesson_llama&utm_medium=referral)*
 
@@ -14,7 +12,7 @@ It's 4:15 on a Sunday afternoon. You're at the kitchen table, laptop open, surro
 
 If this scene feels uncomfortably familiar, you're not alone — and more importantly, you're not doing anything wrong. Surveys consistently show teachers spend seven or more hours a week on planning, most of it unpaid, most of it on weekends. The problem usually isn't your work ethic. It's that nobody ever taught us a *system* for weekly planning. We just kind of... improvise it, every single week, from scratch.
 
-This post is the routine I wish someone had handed me my first year. It's not about prettier plans or color-coded binders. It's about getting a solid week of lessons on paper fast enough that Sunday still belongs to you.
+This post is the routine I wish someone had handed me my first year. It's not about prettier plans or colour-coded binders. It's about getting a solid week of lessons on paper fast enough that Sunday still belongs to you.
 
 ## Why Lesson Planning Eats Your Weekend
 
@@ -39,7 +37,7 @@ This one shift cuts planning time dramatically, because you're no longer asking 
 
 ## Batch by Block, Not by Day
 
-Here's a mistake I made for years: planning chronologically. Monday for all my preps, then Tuesday for all my preps. It feels organized, but it forces your brain to switch contexts constantly.
+Here's a mistake I made for years: planning chronologically. Monday for all my preps, then Tuesday for all my preps. It feels organised, but it forces your brain to switch contexts constantly.
 
 Instead, **plan one prep for the whole week in a single sitting.** All of Monday-through-Friday for your first-period class, then all of it for your third-period class. Three preps means three batches.
 
@@ -96,11 +94,3 @@ Here's what I want you to take from all of this: lesson planning is a *task*, no
 The goal isn't a beautiful plan book. It's effective teaching, done by a teacher who still has a life — and who makes it to June with something left in the tank.
 
 A good system gets you there. Anchors, batches, skeletons, timers, a parking lot, and a buffer. Try two of them this week and see how your Sunday feels.
-
-## A Tool Built Around This Exact Problem
-
-This routine works — but it still asks a lot of you. That's exactly why I'm building **Lesson Llama**: a lesson planning tool designed around how teachers actually plan. Reusable lesson structures so you're never staring at a blank page, a fast weekly view so you can see the whole week at a glance, and a place to park ideas until you need them.
-
-Lesson Llama isn't live yet — we're still building, and we want to build it *with* real teachers, not just for them. If faster, saner weekly planning sounds like something your future self would thank you for, **join the waitlist at [lessonllama.app](https://lessonllama.app)**. You'll be the first to know when it launches, and early waitlist teachers will help shape what it becomes.
-
-Your Sundays are worth it.
