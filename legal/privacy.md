@@ -5,7 +5,7 @@ description: "Privacy Policy for Lesson Llama."
 
 # Privacy Policy
 
-_Last updated 5 December 2026_
+_Last updated 28 December 2026_
 
 ## In short
 
@@ -39,7 +39,7 @@ Technical information necessary to run the service, such as the IP address your 
 
 We do not collect student personal data. Lesson Llama plans lessons; it does not hold class lists, student names, marks or reports.
 
-We do not use analytics, crash reporting, advertising networks, session recording, heat mapping, or any third-party tracking. None of that code is in the product.
+We do not use analytics, advertising networks, session recording, heat mapping, or any third-party tracking. None of that code is in the product. The one third-party service that runs in the app is Sentry, which receives error reports and the feedback you choose to send; it is described under "Who processes your data for us" below.
 
 We do not build a profile of you, and we do not sell, rent or share your personal data with anyone for their own purposes.
 
@@ -65,16 +65,17 @@ To send you service messages about your account or subscription. Legal basis: pe
 
 Connecting Google Classroom is optional. Nothing in the product requires it, and everything else works without it.
 
-If you connect it, we ask Google for two permissions:
+Lesson Llama asks Google only for the permissions a feature needs, and only when you first use that feature:
 
-- to read the list of courses you teach, so that you can set up your classes without retyping them;
-- to create and update class materials in those courses, so that you can post a lesson to a class.
+- **When you connect:** to see the list of courses you teach, so that you can set up your classes without retyping them; to create and update class materials in those courses, so that you can post a lesson to a class; and to see and create topics in those courses, so that a unit's posts can sit under one topic.
+- **If you post a lesson as an assignment:** to create and update assignments in your courses.
+- **If you bring work in from Classroom:** to read the assignments, questions, materials and topics in a class's Classwork, so that you can turn them into units and lessons.
 
-We post only when you choose to post a particular lesson to a particular class. Nothing is posted automatically, and nothing is posted when you save. A post contains the lesson text and the links you chose to include, written for students. Your private notes, assessment notes, differentiation notes and reflections are never included.
+We post only when you choose to post a particular lesson or unit to a particular class. Nothing is posted automatically, and nothing is posted when you save. A post contains the lesson text and the links you chose to include, written for students. Your private notes, assessment notes, differentiation notes and reflections are never included. We never rename or delete a topic you made.
 
-So that posting the same lesson again updates the existing post instead of creating a duplicate, we keep a record of which lesson went to which class, along with Classroom's identifier and link for the post. The permission Google grants for each post is short-lived, and we do not store it.
+So that posting the same lesson again updates the existing post instead of creating a duplicate, we keep a record of which lesson went to which class, along with Classroom's identifier and link for the post, the topic it was filed under, and a fingerprint of the post's text, which lets us warn you before an update would replace changes you made in Classroom. When you ask us to, we read a post again: to check it for changes, or to link a lesson to a post you made in Classroom yourself. Work you bring in from Classroom becomes units and lessons stored like any others you write, each with a note of the Classroom item it came from. The permission Google grants is short-lived, and we do not store it.
 
-We do not read your students' names, class rosters, submitted work or grades, and we do not ask Google for permission to.
+We do not read your students' names, class rosters, submitted work or grades. Google's permission screen describes the assignment permissions as covering students' work and grades, because Google groups assignments and student submissions together. Lesson Llama uses them only to create and read the assignments themselves. It never reads, changes or grades a student's submission.
 
 Lesson Llama's use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements. We use Google user data only to provide and improve the features you have asked for. We do not transfer it to others except as necessary to provide those features, do not use it for advertising, and do not allow humans to read it except with your explicit permission, for security purposes, to comply with applicable law, or where the data has been aggregated and anonymised.
 
@@ -85,6 +86,8 @@ You can disconnect at any time, in the app or at your Google Account permissions
 Google Cloud / Firebase — authentication, database, hosting and server functions. Data is stored in the United States.
 
 Stripe — payment processing and subscription billing. Stripe is the controller of your payment card data, under its own privacy policy.
+
+Sentry — error reports and the feedback you choose to send. When something goes wrong in the app, a technical report (the error and where in the app it happened) is sent so that we can fix it. If you send feedback, it contains your note and any screenshot you choose to attach. Reports carry your account's internal identifier, not your name, and include your email address only if you type it into the feedback form. Data is stored in the United States.
 
 These providers act on our instructions, except where they are independent controllers in their own right (Stripe for payments, Google for your Google Account itself). We do not use any other third-party processor.
 
@@ -132,5 +135,5 @@ If you believe a child has created an account, tell us at lucy@lessonllama.app a
 
 If we change this policy in a way that materially affects you, we will tell you by email or in the app before it takes effect.
 
-Last updated: 5 December 2026.
+Last updated: 28 December 2026.
 
