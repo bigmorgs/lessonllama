@@ -8,7 +8,7 @@ This repository is public. Never commit, log or put in a pull request any key, t
 
 | Setting | Value |
 |---|---|
-| Time zone | NOT SET (confirm with the owner during setup) |
+| Time zone | Asia/Kuala_Lumpur (UTC+8, no daylight saving) |
 | Draft run | Monday, 05:07 |
 | X thread | Next Tuesday, 09:00 |
 | Facebook post | Next Wednesday, 12:00 |
