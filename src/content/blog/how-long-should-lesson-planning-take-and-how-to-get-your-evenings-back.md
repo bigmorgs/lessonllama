@@ -2,14 +2,17 @@
 title: 'How Long Should Lesson Planning Take? (And How to Get Your Evenings Back)'
 description: "Teachers often spend 7+ hours a week lesson planning. Here's how long it should take — and practical ways to cut your planning time down."
 pubDate: 2026-08-20
-tags: ['lesson planning time', 'teacher time management', 'lesson planning tips']
+tags: ["Lesson Planning", "Teacher Workload"]
+cover: '/blog-images/how-long-should-lesson-planning-take-and-how-to-get-your-evenings-back.jpg'
 ---
 
 ## The Sunday Night Question Every Teacher Knows
 
+*Photo by [Aron Visuals](https://unsplash.com/@aronvisuals?utm_source=lesson_llama&utm_medium=referral) on [Unsplash](https://unsplash.com/photos/selective-focus-photo-of-brown-and-blue-hourglass-on-stones-BXOXnQ26B7o?utm_source=lesson_llama&utm_medium=referral)*
+
 It's 7 p.m. on a Sunday. Dinner's done, the house is quiet, and instead of relaxing, you're staring at a blank planning template wondering how the weekend disappeared again.
 
-If that scene feels painfully familiar, you're not alone. "How long should lesson planning take?" is one of the most common questions teachers ask — and judging by how often it's searched, it's one of the most persistent pain points in the profession. This week alone, teacher conversations about lesson planning time outnumbered nearly every other topic we track.
+If that scene feels painfully familiar, you're not alone. "How long should lesson planning take?" is one of the most common questions teachers ask — and judging by how often it's searched, it's one of the most persistent pain points in the profession.
 
 So let's talk about it honestly: how much time teachers actually spend planning, why it balloons, what's realistic, and — most importantly — how to shrink it without sacrificing the quality of your lessons.
 
@@ -51,7 +54,7 @@ The real question isn't "what's the perfect number?" It's this: *is your plannin
 
 You don't need a total system overhaul. Small shifts compound fast. Here are five that actually work:
 
-**1. Build once, reuse forever.** Every lesson you plan is an asset. Save it in an organized way — by unit, standard, or topic — so next year's version of you starts at 80% done instead of 0%. Even a simple folder system beats digging through old emails and drives.
+**1. Build once, reuse forever.** Every lesson you plan is an asset. Save it in an organised way — by unit, standard, or topic — so next year's version of you starts at 80% done instead of 0%. Even a simple folder system beats digging through old emails and drives.
 
 **2. Timebox your planning.** Give yourself a hard limit: 40 minutes per lesson, timer running. It sounds rigid, but constraints force decisions. Without a limit, planning expands to fill whatever time you give it (hello, Sunday night).
 
@@ -63,14 +66,8 @@ You don't need a total system overhaul. Small shifts compound fast. Here are fiv
 
 ## The Real Goal: Planning That's Sustainable
 
-Here's what we believe after listening to hundreds of teachers talk about this: lesson planning shouldn't be a race to do less for your students. It should be about removing the friction that has nothing to do with good teaching — the blank pages, the scavenger hunts, the repetitive formatting — so your limited planning time goes toward the parts that actually matter.
+Lesson planning shouldn't be a race to do less for your students. It should be about removing the friction that has nothing to do with good teaching — the blank pages, the scavenger hunts, the repetitive formatting — so your limited planning time goes toward the parts that actually matter.
 
 Great teaching comes from your expertise, your relationships, and your instincts in the room. It doesn't come from the 45 minutes you spent hunting for a worksheet or reformatting a template.
 
 The teachers who sustain long, happy careers aren't the ones who plan the most hours. They're the ones who build systems that protect their time — and their evenings, weekends, and energy.
-
-## We're Building Something to Help
-
-This exact problem — the hours lost to lesson planning — is why we're building Lesson Llama. It's a lesson planning tool designed to help teachers plan smarter and faster, so your best ideas don't require your entire Sunday.
-
-We're not live yet, but we're getting close, and we're shaping the product with input from real teachers like you. If reclaiming your planning time sounds good, join the waitlist at [lessonllama.app](https://lessonllama.app). You'll be the first to know when we launch — and your evenings will thank you.
