@@ -4,7 +4,10 @@ description: "Claude for Teachers is a strong launch for US educators, but its s
 pubDate: 2026-07-17
 tags: ["AI in Education", "International Schools", "Claude"]
 author: "Jon Arnott"
+cover: '/blog-images/claude-for-teachers-just-launched-here-s-what-international-school-teachers-need-to-know.jpg'
 ---
+
+*Photo by [Vitaly Gariev](https://unsplash.com/@silverkblack?utm_source=lesson_llama&utm_medium=referral) on [Unsplash](https://unsplash.com/photos/woman-working-on-a-laptop-in-front-of-a-chalkboard-CBztr5_8Hso?utm_source=lesson_llama&utm_medium=referral)*
 
 <p>On July 14, 2026, Anthropic launched Claude for Teachers — free premium AI access for verified K-12 educators in the US, grounded in a live database of academic standards across all 50 states. It connects with platforms like OpenSciEd and Illustrative Mathematics, includes FERPA-aligned data terms, and gives teachers access to Claude's full agentic capabilities at no cost.</p>
 <p>It's a genuinely impressive launch. If you teach in the United States, it's worth signing up.</p>

@@ -3,7 +3,10 @@ title: 'Why Lesson Planning Takes So Long (and 7 Ways to Get Your Evenings Back)
 description: "Lesson planning eating your evenings? Here's why it takes so long — plus 7 practical ways teachers can plan smarter and save time each week."
 pubDate: 2026-07-28
 tags: ['lesson planning', 'teacher workload', 'time-saving tips']
+cover: '/blog-images/why-lesson-planning-takes-so-long-and-7-ways-to-get-your-evenings-back.jpg'
 ---
+
+*Photo by [Mykyta Kravčenko](https://unsplash.com/@makitrenko?utm_source=lesson_llama&utm_medium=referral) on [Unsplash](https://unsplash.com/photos/a-woman-sitting-at-a-desk-in-front-of-a-lamp-R6HSykHkzvQ?utm_source=lesson_llama&utm_medium=referral)*
 
 It's Sunday afternoon. The laptop is open, the coffee's gone cold, and somehow the weekend has narrowed down to this: you, a blank planning document, and the slow realisation that the next few hours are already spoken for.
 
