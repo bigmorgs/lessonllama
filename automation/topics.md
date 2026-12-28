@@ -27,6 +27,6 @@ The weekly task takes the first `todo` row for the current month (or `any`). Edi
 | todo | Jul | A light summer planning list | The few jobs worth doing before August, and what to leave alone | |
 | todo | Aug | First week lessons that teach your routines | A plan for the opening week in a new school year | |
 | todo | Aug | Mapping your first month | Detailed plans for week one and an outline for the rest | |
-| todo | any | Differentiation you can plan in ten minutes | One task with adjustable support and challenge | |
+| done | any | Differentiation you can plan in ten minutes | One task with adjustable support and challenge | differentiation-you-can-plan-in-ten-minutes |
 | todo | any | ATL skills in everyday lessons | Teaching one skill explicitly instead of listing five in the planner | |
 | todo | any | Building a shared resource bank that people use | Naming, organising and pruning as a department | |
