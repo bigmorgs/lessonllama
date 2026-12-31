@@ -6,8 +6,13 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Lesson Llama — Smart lesson planning for teachers. Let Lesson Llama carry the load." />
-    <title>Lesson Llama — Let us carry the load</title>
+    <meta name="description" content="A unit and lesson planner for international school teachers, built around rotating timetables. Join the waitlist or help test it." />
+    <title>Lesson Llama — Unit planning that fits your timetable</title>
+    <meta property="og:title" content="Lesson Llama — Unit planning that fits your timetable" />
+    <meta property="og:description" content="A unit and lesson planner for international school teachers, built around rotating timetables. Join the waitlist or help test it." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://lessonllama.app/web-app-manifest-512x512.png" />
+    <meta name="twitter:card" content="summary" />
     <link rel="icon" type="image/x-icon" href="/favicon.ico" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png" />
@@ -162,6 +167,9 @@
         line-height: 1.7;
       }
 
+      .tester-link { font-weight: 700; color: var(--slate-mid); }
+      .tester-link a { color: var(--teal-dark); }
+
       /* WAITLIST FORM */
       .waitlist-box {
         background: var(--white);
@@ -182,6 +190,9 @@
         color: var(--slate-mid);
         margin-bottom: 1.1rem;
       }
+
+      .waitlist-box .form-fallback { margin: 0.6rem 0 0; }
+      .form-fallback a { color: var(--teal-dark); }
 
       /* RIGHT COLUMN — Lucy */
       .hero-right {
@@ -401,7 +412,6 @@
         .hero-badge { align-self: center; }
         .hero-sub { max-width: 100%; }
         .waitlist-box { max-width: 100%; }
-        .hero-right { order: -1; }
         .lucy-disc { width: 280px; height: 280px; }
         .lucy-img { width: 220px; }
         .lucy-bubble { top: 2%; right: 0; font-size: 0.78rem; }
@@ -409,7 +419,11 @@
 
       @media (max-width: 600px) {
         nav { padding: 1rem 1.2rem; }
-        .hero { padding: 3rem 1.2rem 2rem; }
+        .nav-logo { font-size: 1.15rem; }
+        .nav-right { gap: 0.9rem; }
+        .nav-links a[href="/"] { display: none; }
+        .nav-cta { padding: 0.5rem 0.9rem; font-size: 0.85rem; white-space: nowrap; }
+        .hero { padding: 1.8rem 1.2rem 2rem; }
         .waitlist-box { padding: 1.4rem; }
         .lucy-disc { width: 220px; height: 220px; }
         .lucy-img { width: 180px; }
@@ -448,16 +462,17 @@
         <h1>Let Lesson Llama<br><em>carry the load</em></h1>
 
         <p class="hero-sub">
-          AI-assisted lesson and unit planning for teachers — every curriculum, every level.
-          Spend less time planning, more time in front of your class.
+          A unit and lesson planner for international school teachers. Map your units onto the
+          timetable you really teach, rotation days and holidays included.
         </p>
+
+        <p class="tester-link">Teach MYP? <a href="/testers">Help us test Lesson Llama before launch &rarr;</a></p>
 
         <div class="waitlist-box" id="waitlist">
           <h2>Be first through the gate 🎉</h2>
           <p>Join the waitlist and get early access when we launch.</p>
           <iframe
             data-tally-src="https://tally.so/embed/zxbkLM?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1"
-            loading="lazy"
             width="100%"
             height="277"
             frameborder="0"
@@ -471,6 +486,7 @@
             if("undefined"!=typeof Tally)v();
             else if(d.querySelector('script[src="'+w+'"]')==null){var s=d.createElement("script");s.src=w,s.onload=v,s.onerror=v,d.body.appendChild(s);}
           </script>
+          <p class="form-fallback">Form not showing? <a href="https://tally.so/r/zxbkLM">Open it in a new page</a>.</p>
         </div>
       </div>
 
@@ -492,29 +508,29 @@
     <!-- FEATURES -->
     <section class="features">
       <p class="section-label">What Lesson Llama does</p>
-      <h2 class="section-title">Heavy lifting, handled</h2>
-      <p class="section-sub">Lesson Llama takes the repetitive, time-consuming parts of planning off your plate.</p>
+      <h2 class="section-title">See the semester before it happens</h2>
+      <p class="section-sub">Plan the unit once, see where it fits, and spot problems while there is still time to move things.</p>
 
       <div class="features-grid">
         <div class="feature-card">
           <div class="feature-icon">📋</div>
-          <h3>Unit Planner Builder</h3>
-          <p>Generate curriculum-aligned unit planners in minutes. Add your context and let Lesson Llama do the heavy lifting.</p>
+          <h3>Unit planner</h3>
+          <p>Keep each unit in one place, with planning fields for the IB PYP, MYP and DP or a general layout for other courses.</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon">📚</div>
-          <h3>Lesson Sequencing</h3>
-          <p>Plan coherent lesson sequences that flow naturally from your unit goals and learning objectives.</p>
+          <h3>Lessons inside units</h3>
+          <p>Build the sequence of lessons for a unit, then keep it to adapt for another class or another year.</p>
         </div>
         <div class="feature-card">
-          <div class="feature-icon">🎯</div>
-          <h3>Curriculum Aligned</h3>
-          <p>Built with IB MYP, IGCSE, A-Level, AP, and more in mind — no manual cross-referencing needed.</p>
+          <div class="feature-icon">🗓️</div>
+          <h3>Built for rotating timetables</h3>
+          <p>Drag a unit onto your semester. Lesson Llama follows your rotation days and days off to show the lessons you have.</p>
         </div>
         <div class="feature-card">
-          <div class="feature-icon">⚡</div>
-          <h3>AI-Assisted, Teacher-Led</h3>
-          <p>Lesson Llama suggests, you decide. Stay in control while saving hours every week.</p>
+          <div class="feature-icon">✏️</div>
+          <h3>Teacher-led</h3>
+          <p>You make the planning decisions. Lesson Llama keeps them organised, from the whole semester to a single lesson.</p>
         </div>
       </div>
     </section>
@@ -539,7 +555,7 @@
     <!-- BOTTOM CTA -->
     <section class="bottom-cta">
       <h2>Ready to lighten the load? 🦙</h2>
-      <p>Join teachers already on the waitlist for early access.</p>
+      <p>Leave your email and we will tell you when Lesson Llama is ready.</p>
       <a href="#waitlist" class="btn-primary">Join the Waitlist</a>
     </section>
 

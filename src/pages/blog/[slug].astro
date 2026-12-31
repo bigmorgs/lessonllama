@@ -298,6 +298,10 @@ const pageDescription = post.data.description;
       /* ── RESPONSIVE ── */
       @media (max-width: 600px) {
         nav { padding: 1rem 1.2rem; }
+        .nav-logo { font-size: 1.15rem; }
+        .nav-right { gap: 0.9rem; }
+        .nav-links a[href="/"] { display: none; }
+        .nav-cta { padding: 0.5rem 0.9rem; font-size: 0.85rem; white-space: nowrap; }
         .nav-links { gap: 1rem; }
         .post-wrap { padding: 2rem 1.2rem 4rem; }
       }
@@ -349,7 +353,7 @@ const pageDescription = post.data.description;
 
       <div class="post-footer-cta">
         <h2>Let Lesson Llama carry the load 🦙</h2>
-        <p>AI-assisted lesson and unit planning for teachers. Join the waitlist for early access.</p>
+        <p>Unit and lesson planning that fits a rotating timetable. Join the waitlist for early access.</p>
         <a href="/#waitlist" class="btn-white">Join the Waitlist</a>
       </div>
     </article>
