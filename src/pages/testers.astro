@@ -1,0 +1,126 @@
+---
+// Founding tester page
+import LegalLayout from '../layouts/LegalLayout.astro';
+
+// Paste the ID of the tester form from Tally here (the last part of its address).
+// While this is empty, the page shows an email button instead.
+const TALLY_FORM_ID = '';
+
+const subject = 'Lesson Llama founding tester';
+const body = [
+  'Hi Lucy,',
+  '',
+  "I'd like to help test Lesson Llama.",
+  '',
+  'Name:',
+  'Curriculum and subject:',
+  'The next unit I need to plan:',
+  'My timetable (for example, a 6-day or 8-day rotation):',
+].join('\r\n');
+const mailto = `mailto:lucy@lessonllama.app?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+---
+
+<LegalLayout
+  title="Become a founding tester — Lesson Llama"
+  description="We're looking for 10 MYP teachers to plan one real unit with Lesson Llama and tell us what needs fixing."
+>
+  <p class="eyebrow">Founding testers wanted</p>
+  <h1>Plan one real unit. Tell us what's wrong with it.</h1>
+  <p class="lead">
+    Lesson Llama is a unit planner that understands rotating timetables. Before we launch,
+    we'd like 10 MYP teachers to use it for real planning and be honest about what needs fixing.
+  </p>
+  <p class="action"><a class="button" href="#apply">Apply to test</a></p>
+
+  <h2>What you'll try</h2>
+  <ul>
+    <li><strong>Plan a unit</strong> with MYP fields such as key concept, global context and statement of inquiry.</li>
+    <li><strong>Drag it onto your semester</strong> and see the lessons you have, based on your rotation days and days off.</li>
+    <li><strong>Build the lessons</strong> inside the unit, then check how they fall week by week.</li>
+  </ul>
+
+  <h2>What we're asking for</h2>
+  <ul>
+    <li>Set up your timetable and plan one unit you'll really teach.</li>
+    <li>Spend 20 minutes telling us how it went, by call or in writing.</li>
+    <li>Use a laptop or desktop computer. The planner isn't designed for phones yet.</li>
+  </ul>
+
+  <h2>What you'll get</h2>
+  <ul>
+    <li>Free use of the planner, including the MYP fields, throughout the test. No card needed.</li>
+    <li>A direct line to the teacher building it.</li>
+    <li>A real say in what gets fixed first.</li>
+  </ul>
+
+  <h2>Before you apply</h2>
+  <p>
+    This is an early version, so expect rough edges and keep a copy of anything important.
+    The day and month views aren't ready, and Lesson Llama doesn't write plans for you.
+    Please don't enter students' names or personal details.
+  </p>
+
+  <section class="apply" id="apply">
+    <h2>Apply to test</h2>
+    <p>We'll start with a few teachers at a time, so you may not hear about a place straight away.</p>
+    {TALLY_FORM_ID ? (
+      <iframe
+        src={`https://tally.so/embed/${TALLY_FORM_ID}?alignLeft=1&hideTitle=1&transparentBackground=1`}
+        width="100%"
+        height="620"
+        title="Founding tester application"
+      />
+    ) : (
+      <Fragment>
+        <p class="action"><a class="button" href={mailto}>Apply by email</a></p>
+        <p class="small">
+          Button not working? Write to <a href="mailto:lucy@lessonllama.app">lucy@lessonllama.app</a> with
+          your subject and the next unit you need to plan.
+        </p>
+      </Fragment>
+    )}
+    <p class="small">We'll use your details only to run the test. See our <a href="/privacy">privacy policy</a>.</p>
+  </section>
+
+  <p class="small">Not an MYP teacher, or no time to test? <a href="/#waitlist">Join the waitlist</a> instead.</p>
+</LegalLayout>
+
+<style>
+  .eyebrow {
+    color: var(--teal-dark);
+    font-weight: 800;
+    margin-bottom: 0.5rem;
+  }
+  .lead {
+    font-size: 1.15rem;
+    margin-top: 1rem;
+  }
+  ul {
+    color: var(--slate-mid);
+    padding-left: 1.25rem;
+  }
+  li + li { margin-top: 0.6rem; }
+  li strong { color: var(--slate); }
+  .action { margin-top: 1.5rem; }
+  .button {
+    display: inline-block;
+    background: var(--teal-dark);
+    color: var(--white) !important;
+    padding: 0.8rem 1.8rem;
+    border-radius: 2rem;
+    font-weight: 800;
+    text-decoration: none;
+  }
+  .button:hover { background: var(--slate); }
+  .button:focus-visible { outline: 3px solid var(--slate); outline-offset: 3px; }
+  .apply {
+    background: var(--teal-light);
+    border-radius: 1rem;
+    padding: 1.8rem;
+    margin: 2.5rem 0 1.5rem;
+    scroll-margin-top: 6rem;
+  }
+  .apply h2 { margin-top: 0; }
+  .apply iframe { border: 0; margin-top: 1rem; }
+  .small { font-size: 0.9rem; margin-top: 1rem; }
+</style>
