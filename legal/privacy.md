@@ -5,11 +5,11 @@ description: "Privacy Policy for Lesson Llama."
 
 # Privacy Policy
 
-_Last updated 28 December 2026_
+_Last updated 31 December 2026_
 
 ## In short
 
-Lesson Llama is a planning tool for teachers. We store the plans you write and the account details needed to let you back in and bill you if you subscribe.
+Lesson Llama is a planning tool for teachers. We store the plans you write and the account details needed to let you back in and bill you if you subscribe. If you join our waitlist or apply to be a tester, we also keep the details you give us for that.
 
 We do not run analytics, advertising, or third-party tracking of any kind. There is no tracking pixel, no advertising identifier, and no behavioural profiling. We do not sell or share your data.
 
@@ -30,6 +30,10 @@ Where the UK or EU General Data Protection Regulation applies, we are the "contr
 Account information. Your email address, and your display name if you provide one. If you sign in with Google, we receive your email address, name, and profile picture URL from Google — we do not receive your Google password.
 
 Your planning content. The units, lessons, tasks, resources, reflections, timetables, classes, semesters and settings you create. Class names are whatever you type; we do not require them to identify anyone.
+
+Waitlist details, if you join the waitlist. Your name and email address.
+
+Tester applications and feedback, if you apply to test Lesson Llama. Your name, your email address, the curriculum and subject you teach, the next unit you plan to teach, how your timetable works, and anything else you choose to tell us. If you take part, we also keep the feedback you give us and our messages with you.
 
 Billing information, if you subscribe. We store an identifier for your customer and subscription records at Stripe, your plan, its status, and its renewal date. We never see or store your card number — card details are entered on Stripe's own payment page and never reach us.
 
@@ -52,6 +56,10 @@ We do not ask for it, we do not need it, and your school will usually have its o
 ## Why we process it, and on what legal basis
 
 To provide the service you asked for — storing and showing your plans, signing you in, syncing across your devices. Legal basis: performance of our contract with you.
+
+To run the waitlist — telling you when Lesson Llama is ready and offering you early access. Legal basis: your consent, which you can withdraw at any time by emailing lucy@lessonllama.app.
+
+To run the test — choosing testers, giving them access, contacting them about the test and learning from their feedback. Legal basis: taking the steps you asked for when you applied, and our legitimate interests in improving Lesson Llama before launch. Applying does not add you to the waitlist or any mailing list.
 
 To take payment and manage subscriptions, where you buy one. Legal basis: performance of our contract with you, and compliance with tax and accounting obligations.
 
@@ -89,17 +97,29 @@ Stripe — payment processing and subscription billing. Stripe is the controller
 
 Sentry — error reports and the feedback you choose to send. When something goes wrong in the app, a technical report (the error and where in the app it happened) is sent so that we can fix it. If you send feedback, it contains your note and any screenshot you choose to attach. Reports carry your account's internal identifier, not your name, and include your email address only if you type it into the feedback form. Data is stored in the United States.
 
-These providers act on our instructions, except where they are independent controllers in their own right (Stripe for payments, Google for your Google Account itself). We do not use any other third-party processor.
+Tally — the waitlist form, and the tester application form if we use one. Tally is based in Belgium and stores form responses in the European Union.
+
+Proton — email. If you write to us, including to apply as a tester, your message is held in our Proton Mail account.
+
+Cloudflare — hosting for this website. Cloudflare handles your IP address in order to deliver the pages and keep the site secure.
+
+This website also loads its font from Google Fonts, so your browser sends your IP address to Google when you visit.
+
+These providers act on our instructions, except where they are independent controllers in their own right (Stripe for payments, Google for your Google Account itself and for Google Fonts). We do not use any other third-party processor.
 
 ## Where your data is held
 
-Our database and server functions run in Google Cloud's us-central1 region, in the United States.
+Our database and server functions run in Google Cloud's us-central1 region, in the United States. Waitlist responses are stored by Tally in the European Union.
 
 If you are in the UK or EEA, this means your personal data is transferred outside your home jurisdiction. Those transfers rely on the European Commission's Standard Contractual Clauses and the UK Addendum, which our providers incorporate into their terms.
 
 ## How long we keep it
 
 Your account and planning content: for as long as your account exists. Delete your account and it is removed.
+
+Waitlist details: until we have told you that Lesson Llama has launched, or for 12 months after you join, whichever comes first. We delete them sooner if you ask.
+
+Tester applications and feedback: for up to six months after the test ends. We delete them sooner if you ask. We may keep notes about what to improve, without your name or contact details. Plans you make while testing are kept like any other account content.
 
 Billing records: for as long as tax and accounting law requires, typically seven years, even after you close your account.
 
@@ -135,5 +155,5 @@ If you believe a child has created an account, tell us at lucy@lessonllama.app a
 
 If we change this policy in a way that materially affects you, we will tell you by email or in the app before it takes effect.
 
-Last updated: 28 December 2026.
+Last updated: 31 December 2026.
 
